@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | TechFix Moz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="text-logo" href="index.html">TechFix <strong>Moz</strong></a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-menu"
+        >
+          Menu
+        </button>
+        <div class="nav-links" id="main-menu">
+          <a href="index.html">Home</a><a href="about.html">About</a
+          ><a href="services.html">Services</a
+          ><a class="active" href="contact.html">Contact</a
+          ><a href="credits.html">Credits</a><a href="admin.html">Admin Login</a
+          ><a class="button" href="#booking">Book a Repair</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="page-heading">
+        <div class="container">
+          <p class="eyebrow">Visit or contact us</p>
+          <h1>Book a Repair</h1>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container contact-grid">
+          <aside class="contact-details card">
+            <h2>Business Details</h2>
+            <p><strong>Business:</strong> TechFix Moz</p>
+            <p><strong>Owner:</strong> Mmuhamad Mabroor khan</p>
+            <p><strong>Address:</strong> Rua da Tecnologia 7, Shop 3, Maputo</p>
+            <p>
+              <strong>Phone:</strong>
+              <a href="tel:+258840002202">+258 84 000 2202</a>
+            </p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:repairs@techfixmoz.example"
+                >repairs@techfixmoz.example</a
+              >
+            </p>
+            <h3>Opening hours</h3>
+            <p>Monday-Friday: 08:30-18:00</p>
+            <p>Saturday: 09:00-14:00</p>
+            <p>Sunday and public holidays: Closed</p>
+          </aside>
+          <form id="booking" class="form-card" novalidate>
+            <h2>Repair Enquiry</h2>
+            <p class="demo-note">
+              Demonstration form: details are stored only in this browser.
+            </p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="full-name">Full name</label
+                ><input id="full-name" name="fullName" required />
+              </div>
+              <div class="field">
+                <label for="email">Email address</label
+                ><input id="email" name="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="phone">Phone number</label
+                ><input id="phone" name="phone" required />
+              </div>
+              <div class="field">
+                <label for="device-type">Device type</label
+                ><select id="device-type" name="deviceType" required>
+                  <option value="">Choose device</option>
+                  <option>Phone</option>
+                  <option>Laptop</option>
+                  <option>Tablet</option>
+                  <option>Accessory</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="device-model">Device brand and model</label
+                ><input id="device-model" name="deviceModel" required />
+              </div>
+              <div class="field">
+                <label for="service-required">Service required</label
+                ><select id="service-required" name="service" required></select>
+              </div>
+              <div class="field field-full">
+                <label for="problem">Description of the problem</label
+                ><textarea
+                  id="problem"
+                  name="problem"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <div class="field">
+                <label for="appointment-date">Preferred appointment date</label
+                ><input
+                  id="appointment-date"
+                  name="appointmentDate"
+                  type="date"
+                  required
+                />
+              </div>
+            </div>
+            <button class="button" type="submit">Submit</button>
+            <p id="form-status" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="text-logo footer-logo" href="index.html"
+            >TechFix <strong>Moz</strong></a
+          >
+          <p>Reliable technology repair in Maputo.</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <p>Rua da Tecnologia 7, Shop 3, Maputo</p>
+          <p><a href="tel:+258840002202">+258 84 000 2202</a></p>
+        </div>
+        <div>
+          <h2>Opening Hours</h2>
+          <p>Monday-Friday: 08:30-18:00</p>
+          <p>Saturday: 09:00-14:00</p>
+        </div>
+      </div>
+    </footer>
+    <script src="main.js"></script>
+    <script src="contact.js"></script>
+  </body>
+</html>

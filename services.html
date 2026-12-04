@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Services | TechFix Moz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="text-logo" href="index.html">TechFix <strong>Moz</strong></a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-menu"
+        >
+          Menu
+        </button>
+        <div class="nav-links" id="main-menu">
+          <a href="index.html">Home</a><a href="about.html">About</a
+          ><a class="active" href="services.html">Services</a
+          ><a href="contact.html">Contact</a><a href="credits.html">Credits</a
+          ><a href="admin.html">Admin Login</a
+          ><a class="button" href="contact.html#booking">Book a Repair</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="page-heading">
+        <div class="container">
+          <p class="eyebrow">Our complete catalogue</p>
+          <h1>Services and Accessories</h1>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="catalogue-toolbar">
+            <label for="catalogue-filter">Category</label
+            ><select id="catalogue-filter">
+              <option value="All">All categories</option>
+              <option>Phone Repairs</option>
+              <option>Laptop Repairs</option>
+              <option>Software and Data</option>
+              <option>Accessories</option>
+            </select>
+          </div>
+          <div id="service-catalogue" class="card-grid"></div>
+        </div>
+      </section>
+      <section class="section section-soft">
+        <div class="container">
+          <h2>Complete Price Table</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Service</th>
+                  <th>Description</th>
+                  <th>Price</th>
+                </tr>
+              </thead>
+              <tbody id="service-price-table"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="text-logo footer-logo" href="index.html"
+            >TechFix <strong>Moz</strong></a
+          >
+          <p>Reliable technology repair in Maputo.</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <p>Rua da Tecnologia 7, Shop 3, Maputo</p>
+          <p><a href="tel:+258840002202">+258 84 000 2202</a></p>
+        </div>
+        <div>
+          <h2>Opening Hours</h2>
+          <p>Monday-Friday: 08:30-18:00</p>
+          <p>Saturday: 09:00-14:00</p>
+          <p>Sunday and public holidays: Closed</p>
+        </div>
+      </div>
+    </footer>
+    <script src="main.js"></script>
+    <script src="services.js"></script>
+  </body>
+</html>

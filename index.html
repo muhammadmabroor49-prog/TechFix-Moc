@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TechFix Moz | Phone and Laptop Repairs</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="text-logo" href="index.html" aria-label="TechFix Moz home"
+          >TechFix <strong>Moz</strong></a
+        >
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-menu"
+        >
+          Menu
+        </button>
+        <div class="nav-links" id="main-menu">
+          <a class="active" href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+          <a href="credits.html">Credits</a>
+          <a href="admin.html">Admin Login</a>
+          <a class="button" href="contact.html#booking">Book a Repair</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Phone and laptop repair in Maputo</p>
+            <h1>Reliable Phone &amp; Laptop Repairs in Maputo</h1>
+            <p>
+              From broken screens to battery problems, TechFix Moz helps you get
+              your devices working again. We offer clear prices, quality parts
+              and professional service.
+            </p>
+            <div class="button-row">
+              <a class="button" href="services.html">Explore Services</a>
+              <a class="button button-secondary" href="contact.html#booking"
+                >Book a Repair</a
+              >
+            </div>
+          </div>
+          <img
+            src="repair.jpg"
+            alt="Technician repairing a mobile phone"
+          />
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container benefits-grid">
+          <article class="card">
+            <h2>Free Diagnosis</h2>
+            <p>We check your device before recommending a repair.</p>
+            <strong>Diagnosis costs 0 MT.</strong>
+          </article>
+          <article class="card">
+            <h2>Three-Month Guarantee</h2>
+            <p>
+              Repairs are covered by a three-month guarantee, subject to its
+              stated conditions.
+            </p>
+          </article>
+          <article class="card">
+            <h2>Clear Pricing</h2>
+            <p>Customers approve the price before repairs begin.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="container">
+          <h2>Popular Services</h2>
+          <div class="card-grid" id="popular-services"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>How It Works</h2>
+          <div class="steps">
+            <article>
+              <span>1</span>
+              <h3>Choose your service.</h3>
+            </article>
+            <article>
+              <span>2</span>
+              <h3>Book an appointment.</h3>
+            </article>
+            <article>
+              <span>3</span>
+              <h3>Bring your device.</h3>
+            </article>
+            <article>
+              <span>4</span>
+              <h3>Collect your repaired device.</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="container search-section">
+          <h2>Find a Service</h2>
+          <form class="search-form" id="service-search-form" role="search">
+            <label class="sr-only" for="service-search">Search services</label>
+            <input
+              id="service-search"
+              type="search"
+              autocomplete="off"
+              placeholder="Search for a repair, service or accessory..."
+              aria-controls="search-suggestions"
+              aria-expanded="false"
+            />
+            <button class="button" type="submit">Search</button>
+            <div
+              class="suggestions"
+              id="search-suggestions"
+              role="listbox"
+            ></div>
+          </form>
+          <div
+            id="search-results"
+            class="search-results"
+            aria-live="polite"
+          ></div>
+        </div>
+      </section>
+
+      <section class="section home-booking-section" id="home-booking">
+        <div class="container">
+          <h2>Quick Repair Booking</h2>
+          <p>
+            Send a repair request from the home page. It will appear in the
+            admin transactions list as pending.
+          </p>
+          <form id="home-booking-form" class="form-card">
+            <div class="form-grid">
+              <div class="field">
+                <label for="home-customer">Your name</label
+                ><input id="home-customer" name="fullName" required />
+              </div>
+              <div class="field">
+                <label for="home-phone">Phone number</label
+                ><input id="home-phone" name="phone" type="tel" required />
+              </div>
+              <div class="field">
+                <label for="home-device">Device type</label
+                ><select id="home-device" name="deviceType" required>
+                  <option value="">Choose one</option>
+                  <option>Phone</option>
+                  <option>Laptop</option>
+                  <option>Tablet</option>
+                  <option>Accessory</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="home-model">Brand and model</label
+                ><input id="home-model" name="deviceModel" required />
+              </div>
+              <div class="field">
+                <label for="home-service">Service needed</label
+                ><select id="home-service" name="service" required></select>
+              </div>
+              <div class="field">
+                <label for="home-date">Preferred date</label
+                ><input
+                  id="home-date"
+                  name="appointmentDate"
+                  type="date"
+                  required
+                />
+              </div>
+            </div>
+            <button class="button" type="submit">Send Repair Request</button>
+            <p
+              id="home-booking-status"
+              class="form-status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="container">
+          <h2>Need Help With Your Device?</h2>
+          <a class="button" href="contact.html#booking"
+            >Book Your Repair Today</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="text-logo footer-logo" href="index.html"
+            >TechFix <strong>Moz</strong></a
+          >
+          <p>Reliable technology repair in Maputo.</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <p>Rua da Tecnologia 7, Shop 3, Maputo</p>
+          <p><a href="tel:+258840002202">+258 84 000 2202</a></p>
+          <p>
+            <a href="mailto:repairs@techfixmoz.example"
+              >repairs@techfixmoz.example</a
+            >
+          </p>
+        </div>
+        <div>
+          <h2>Opening Hours</h2>
+          <p>Monday-Friday: 08:30-18:00</p>
+          <p>Saturday: 09:00-14:00</p>
+          <p>Sunday and public holidays: Closed</p>
+        </div>
+      </div>
+    </footer>
+    <script src="main.js"></script>
+    <script src="search.js"></script>
+    <script src="contact.js"></script>
+  </body>
+</html>
